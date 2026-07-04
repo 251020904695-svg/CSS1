@@ -1,0 +1,51 @@
+/* Căn chỉnh thẻ cha chứa cả tiêu đề và menu */
+.header-container {
+    display: flex; 
+    align-items: center; /* Căn giữa các phần tử theo chiều dọc */
+    justify-content: space-between; /* Đẩy tiêu đề sát lề trái, menu sát lề phải */
+    padding: 20px 50px; /* Thêm khoảng trống (padding) cho 2 bên để không bị sát lề */
+    background-color: #6b0000; /* Màu nền đỏ đậm của bạn */
+    color: white; /* Đổi màu chữ thành trắng */
+}
+
+/* Chỉnh lại khoảng cách cho các link trong menu */
+.menu {
+    display: flex;
+    gap: 30px; /* Tạo khoảng cách giữa các chữ "Home", "Laptop gaming",... */
+}
+/* Xóa gạch chân và đổi màu cho các thẻ a (link) */
+.menu a {
+    text-decoration: none;
+    color: #add8e6; /* Màu xanh nhạt cho giống thiết kế của bạn */
+    font-size: 18px;
+}
+h1{
+    text-align: center;
+}
+ul{
+    display:flex;
+    gap:20px;
+    align-items:stretch;
+    padding:0;
+}
+
+li{
+    flex:1;
+    list-style:none;
+    background:#6b0000;
+    color:white;
+    padding:15px;
+    box-sizing:border-box;
+}
+
+img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    background:white;
+}
+.chantrang{
+    color:white;
+    background-color: rgb(62, 58, 58);
+    font-size: large;
+}
